@@ -27,7 +27,7 @@ Me gusta programar y automatizar todo mi trabajo y mi vida personal en la mayor 
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
 | [**davusic**](https://github.com/davito-03/davusic) | Reproductor de escritorio nativo, local-first y en español. Biblioteca local (`lofty`), streaming con `yt-dlp`, motor nativo `rodio`, letras de LRCLIB e integración Spotify OAuth PKCE sin tocar DRM. | Tauri 2 · Rust · rodio · Wayland |
-| [**dabot**](https://github.com/davito-03/dabot) | Bot de Discord activo 24/7 y panel de control web en FastAPI. 68 cogs en producción, SQLite WAL concurrente y ecosistema económico *Langosta*. | Python 3.12 · discord.py · FastAPI · SQLite |
+| [**dabot**](https://github.com/davito-03/dabot) | Bot de Discord activo 24/7 y panel de control web en FastAPI. 93 cogs en producción, SQLite WAL concurrente, ecosistema económico *Langosta* y ~330 tests con CI. | Python 3.11 · discord.py · FastAPI · SQLite · pytest |
 | [**web**](https://github.com/davito-03/web) | Mi plataforma web personal ([davito.es](https://davito.es)): 14 videojuegos clásicos reescritos a mano en Canvas 2D nativo, comparador en streaming de gasolineras (API MITECO) y chat ligero en PHP 8.3 FPM. | HTML5 Canvas · Vanilla JS · PHP · Leaflet |
 | [**nexo-bot**](https://github.com/davito-03/nexo-bot) | Bot de comunidad a medida para Nexo con gestión de roles dinámicos, tickets con transcripción HTML, eventos y base de datos local SQLite. | TypeScript · Node.js 22 · discord.js |
 | [**telegram-drive**](https://github.com/davito-03/telegram-drive) | Userbot MTProto para transferir y catalogar archivos pesados directamente hacia Google Drive vía `rclone` sin saturar almacenamiento local. | Python · Pyrogram · rclone |
@@ -36,7 +36,7 @@ Me gusta programar y automatizar todo mi trabajo y mi vida personal en la mayor 
 
 ### 🖥️ Infraestructura y entorno
 
-- **VPS / Servidor**: Ubuntu 26.04.1 LTS Server con más de 15 contenedores Docker autónomos (Nextcloud, Jellyfin, Vaultwarden, Uptime Kuma, Beszel), aislados tras una malla privada WireGuard y protegidos por CrowdSec IPS.
+- **VPS / Servidor**: Ubuntu 26.04.1 LTS Server con más de 30 contenedores Docker (Nextcloud, Immich, Vaultwarden, Uptime Kuma, Beszel), aislados tras una malla privada WireGuard y protegidos por CrowdSec IPS.
 - **Escritorio de trabajo**: CachyOS con Ryoku instalado por encima.
 - **Filosofía**: Código claro, local-first siempre que sea posible, cero telemetría invasiva y control total de mis datos.
 
