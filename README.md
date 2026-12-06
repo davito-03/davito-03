@@ -36,7 +36,7 @@ Me gusta programar y automatizar todo mi trabajo y mi vida personal en la mayor 
 
 ### 🖥️ Infraestructura y entorno
 
-- **VPS / Servidor**: Ubuntu 26.04.1 LTS Server con más de 30 contenedores Docker (Nextcloud, Immich, Vaultwarden, Uptime Kuma, Beszel), aislados tras una malla privada WireGuard y protegidos por CrowdSec IPS.
+- **VPS / Servidor**: Ubuntu 26.04.1 LTS Server con más de 30 contenedores Docker (Nextcloud, Immich, Uptime Kuma, Beszel), aislados tras una malla privada WireGuard y protegidos por CrowdSec IPS.
 - **Escritorio de trabajo**: CachyOS con Hyprland.
 - **Filosofía**: Código claro, local-first siempre que sea posible, cero telemetría invasiva y control total de mis datos.
 
