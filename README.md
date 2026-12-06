@@ -27,7 +27,7 @@ Me gusta programar y automatizar todo mi trabajo y mi vida personal en la mayor 
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
 | [**davusic**](https://github.com/davito-03/davusic) | Reproductor de escritorio nativo, local-first y en español. Biblioteca local (`lofty`), streaming con `yt-dlp`, motor nativo `rodio`, letras de LRCLIB e integración Spotify OAuth PKCE sin tocar DRM. | Tauri 2 · Rust · rodio · Wayland |
-| [**dabot**](https://github.com/davito-03/dabot) | Bot de Discord activo 24/7 y panel de control web en FastAPI. 93 cogs en producción, SQLite WAL concurrente, ecosistema económico *Langosta* y ~330 tests con CI. | Python 3.11 · discord.py · FastAPI · SQLite · pytest |
+| [**dabot**](https://github.com/davito-03/dabot) | Bot de Discord activo 24/7 y panel de control web en FastAPI. Más de 90 cogs en producción, SQLite WAL concurrente, ecosistema económico *Langosta* y casi 500 tests con CI. | Python 3.11 · discord.py · FastAPI · SQLite · pytest |
 | [**web**](https://github.com/davito-03/web) | Mi plataforma web personal ([davito.es](https://davito.es)): 14 videojuegos clásicos reescritos a mano en Canvas 2D nativo, comparador en streaming de gasolineras (API MITECO) y chat ligero en PHP 8.3 FPM. | HTML5 Canvas · Vanilla JS · PHP · Leaflet |
 | [**nexo-bot**](https://github.com/davito-03/nexo-bot) | Bot de Discord y web a medida para la comunidad Nexo ([nexo.davito.dev](https://nexo.davito.dev)): moderación, tickets con transcripción HTML, economía, juegos y panel de staff, en un único proceso con SQLite. | TypeScript · Node.js 22 · discord.js |
 | [**nexomc**](https://github.com/davito-03/nexomc) | Red de Minecraft Java + Bedrock (Velocity + Paper) tras un proxy WireGuard, con plugin propio en Java (parkours que se regeneran, clanes, protecciones), web FastAPI con mapa y bots en Python. | Java · Python · FastAPI · Docker Compose |
@@ -37,7 +37,7 @@ Me gusta programar y automatizar todo mi trabajo y mi vida personal en la mayor 
 ### 🖥️ Infraestructura y entorno
 
 - **VPS / Servidor**: Ubuntu 26.04.1 LTS Server con más de 30 contenedores Docker (Nextcloud, Immich, Vaultwarden, Uptime Kuma, Beszel), aislados tras una malla privada WireGuard y protegidos por CrowdSec IPS.
-- **Escritorio de trabajo**: CachyOS con Ryoku instalado por encima.
+- **Escritorio de trabajo**: CachyOS con Hyprland.
 - **Filosofía**: Código claro, local-first siempre que sea posible, cero telemetría invasiva y control total de mis datos.
 
 ---
